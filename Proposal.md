@@ -1,3 +1,5 @@
+# Facilitate Deeper Social Connections
+
 ## Introduction
 
 The purpose of this document is to convey the core values upon which the project is being built. 
