@@ -10,6 +10,10 @@ The purpose of this document is to convey the core values upon which the project
 
 [Self-reported number of close friends is decreasing in the U.S.](https://www.statista.com/chart/28560/number-of-close-friends/). That shows that our current context is providing fewer tools to form deep meaningful relationships.
 
+### Have you ever had real close relationship?
+
+Have you 
+
 ### Do you need help to build more close relationships?
 
 Communication is one of the most important parts of a healthy relationship. For shallow connection is quite enough to share memes, cute pictures, favorite TV shows, or talk about the weather. For a deeper connection, it's necessary to open up and allow the next person to get to know you. That requires deep and personal questions that not everybody would even come up with or at least would feel comfortable asking another person.
