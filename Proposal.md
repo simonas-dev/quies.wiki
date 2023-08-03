@@ -135,8 +135,8 @@ Feel like apps are losing an opportunity to create an upsell midway play session
 
 ## New Solution
 
-Mobile application medium seems to be the most fitting choice and allows for more innovations in the market.
+The primary mission of the project should be to facilitate the escalation of deeper dialogs between people. 
 
-The primary goal of the app should be to facilitate the escalation of deeper dialogs between people. 
+Mobile application medium seems to be the most fitting choice and allows for more innovations in the market.
 
 The tool allowing facilitation is delivering questions to the player based on a relationship type with another player and the topic that the player might be interested in like family, childhood, future dreams, education, relationships, inner feelings, music, film, hobbies, etc... Escalation should be in the hands of the players. The app will present a seductive option that if used is proving that progress is being made during the session. Drive the players to dig deeper.
