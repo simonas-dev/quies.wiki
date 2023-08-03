@@ -2,7 +2,9 @@
 
 ## Introduction
 
-The purpose of this document is to convey the core values upon which the project is being built. 
+The purpose of this document is to define a mission of the project.
+
+It will contain statement of problems the the project attempt to solve, evaluation of existing solutions, and new solution proposal.
 
 ## Problems
 
