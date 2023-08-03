@@ -16,7 +16,7 @@ Communication is one of the most important parts of a healthy relationship. For 
 
 ### Do need help to know yourself?
  
-Not everybody understands themselves let alone another person.
+Not everybody even know themselves that well.
 
 ## Inspirations
 
