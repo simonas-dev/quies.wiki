@@ -12,7 +12,7 @@ The purpose of this document is to convey the core values upon which the project
 
 ### Have you ever had real close relationship?
 
-Have you 
+Close relationship is a pretty abstract term that everybody sees through their own point of view. For the most part is means the closes relationship you personally have had a chance to experience, but for another person your closes relationship to them could look really shallow. One can never be sure since everybody's experience limited by their social bubble.
 
 ### Do you need help to build more close relationships?
 
