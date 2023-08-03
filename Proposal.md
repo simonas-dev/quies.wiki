@@ -16,7 +16,7 @@ Communication is one of the most important parts of a healthy relationship. For 
 
 ### Do need help to know yourself?
  
-Not everybody even know themselves that well.
+What drives you? What attracts you? Do you hold any scars you fear to remember? There are topics we repress and ignore in the modern day-to-day life that normally only have a place at therapists appointment.
 
 ## Inspirations
 
