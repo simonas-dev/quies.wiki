@@ -8,7 +8,7 @@ The purpose of this document is to convey the core values upon which the project
 
 ### Do you need more close relationships?
 
-Self-reported number of close friends is decreasing in the U.S. (https://www.statista.com/chart/28560/number-of-close-friends/). That shows that our current context is providing fewer tools to form deep meaningful relationships.
+[Self-reported number of close friends is decreasing in the U.S.](https://www.statista.com/chart/28560/number-of-close-friends/). That shows that our current context is providing fewer tools to form deep meaningful relationships.
 
 ### Do you need help to build more close relationships?
 
