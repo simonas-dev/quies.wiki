@@ -127,6 +127,12 @@ Takeaways:
 * Love the idea of grouping questions in two dimensions.
 * Some decks are locked under one-time payment.
 
+More:
+
+https://play.google.com/store/search?q=questions&c=apps
+
+https://play.google.com/store/apps/details?id=com.getdailyagape
+
 ### Findings 
 
 The medium of physical cards brings an aura of importance in the world filled screens.
